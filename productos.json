@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Macbook Pro",
+    "precio": 3000.00,
+    "imagen": "https://images.pexels.com/photos/129205/pexels-photo-129205.jpeg"
+  },
+  {
+    "id": 2,
+    "nombre": "iPad Pro",
+    "precio": 2000.00,
+    "imagen": "https://images.pexels.com/photos/1334598/pexels-photo-1334598.jpeg"
+  },
+  {
+    "id": 3,
+    "nombre": "iMac",
+    "precio": 800.00,
+    "imagen": "https://images.pexels.com/photos/2661929/pexels-photo-2661929.jpeg"
+  },
+  {
+    "id": 4,
+    "nombre": "Vision 360",
+    "precio": 10000.00,
+    "imagen": "https://images.pexels.com/photos/29073142/pexels-photo-29073142.jpeg"
+  }
+]
