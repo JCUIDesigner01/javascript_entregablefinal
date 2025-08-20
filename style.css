@@ -5,12 +5,13 @@ body {
   font-family: "Urbanist", sans-serif;
   margin: 0;
   padding: 0;
-  background: #121212;
+  background: #121212; /* Fondo general oscuro */
   font-size: 1rem;
+  color: #fff; /* Texto por defecto en blanco */
 }
 
 header {
-  background: #000;
+  background: #000; /* Encabezado aún más oscuro */
   color: #fff;
   padding: 2rem;
   text-align: center;
@@ -44,9 +45,11 @@ main {
   flex: 3;
 }
 
-/* Tarjetas de producto */
+/* ------------------------------
+  Tarjetas de producto
+------------------------------ */
 .product-card {
-  background: #181818;
+  background: #181818; /* Fondo tarjeta */
   border-radius: 16px;
   box-shadow: 0 4px 10px rgba(0,0,0,0.6);
   padding: 1.5rem;
@@ -58,25 +61,29 @@ main {
 
 .product-card:hover {
   transform: translateY(-4px);
-  background: #242424;
+  background: #242424; /* Un poco más claro al pasar */
 }
 
+/* Imagen de producto */
 .product-card img {
   width: 100%;
   height: 200px;
-  object-fit: cover; /* Imagen rellena */
+  object-fit: cover; /* Imagen rellena el contenedor */
   border-radius: 12px;
   margin-bottom: 1rem;
 }
 
+/* Título del producto */
 .product-card h3 {
   font-weight: 600;
   font-size: 1.3rem;
   margin: 0.5rem 0;
+  color: #fff; /* Texto blanco */
 }
 
+/* Precio del producto */
 .product-card p {
-  color: #b3b3b3;
+  color: #b3b3b3; /* Gris elegante */
   margin: 0.5rem 0 1rem;
 }
 
@@ -84,8 +91,8 @@ main {
 .product-card button {
   padding: 14px;
   border: none;
-  background: #1db9a7;
-  color: #222323;
+  background: #1db9a7; /* Verde agua */
+  color: #222323; /* Texto oscuro para contraste */
   font-size: 1rem;
   border-radius: 50px;
   cursor: pointer;
@@ -95,7 +102,7 @@ main {
 }
 
 .product-card button:hover {
-  background: #1ed760;
+  background: #1ed760; /* Verde más brillante */
 }
 
 /* ------------------------------
@@ -103,7 +110,7 @@ main {
 ------------------------------ */
 .carrito {
   flex: 1;
-  background: #181818;
+  background: #181818; /* Fondo tarjeta carrito */
   border-radius: 16px;
   padding: 1.5rem;
   box-shadow: 0 6px 12px rgba(0,0,0,0.7);
@@ -112,12 +119,15 @@ main {
   overflow-y: auto;
 }
 
+/* Título del carrito */
 .carrito h2 {
   font-weight: 700;
   margin-bottom: 1rem;
   font-size: 1.5rem;
+  color: #fff; /* Blanco para que se vea bien */
 }
 
+/* Lista de productos en carrito */
 .carrito ul {
   list-style: none;
   padding: 0;
@@ -130,7 +140,7 @@ main {
   align-items: center;
   margin-bottom: 0.8rem;
   font-size: 1rem;
-  color: #fff;
+  color: #fff; /* Blanco para los items */
 }
 
 /* Botón eliminar item */
@@ -147,7 +157,7 @@ main {
 }
 
 .carrito li button:hover {
-  background: #2a2a2a;
+  background: #2a2a2a; /* Fondo gris oscuro al pasar */
 }
 
 /* Total del carrito */
@@ -155,7 +165,7 @@ main {
   font-weight: 600;
   font-size: 1.3rem;
   margin-bottom: 1rem;
-  color: #1db9a7;
+  color: #1db9a7; /* Verde agua como acento */
 }
 
 /* Botón vaciar carrito */
@@ -167,11 +177,12 @@ main {
   border-radius: 50px;
   cursor: pointer;
   font-weight: 600;
-  font-size: 1,5rem;
+  font-size: 1rem;
   font-family: "Urbanist", sans-serif;
   width: 100%;
+  transition: background 0.3s ease;
 }
 
 .carrito #vaciar-carrito:hover {
-  background: #e60000;
+  background: #e60000; /* Rojo intenso al pasar */
 }
